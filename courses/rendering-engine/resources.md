@@ -16,5 +16,8 @@
 | RES-10 | [LearnOpenGL: Deferred Shading](https://learnopengl.com/Advanced-Lighting/Deferred-Shading) | R04-01 | ForwardとDeferredのパス・G-buffer・制約を比較 | 未読 |
 | RES-11 | [Khronos OpenGL Rendering Pipeline Overview](https://wikis.khronos.org/opengl/Rendering_Pipeline_Overview) | R01-03・R01-04 | 頂点処理、クリッピング、ラスタライズ、フラグメントの流れ | 未読 |
 | RES-12 | [Microsoft Learn Pipeline Stages](https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-pipeline-stages) / [Output-Merger Stage](https://learn.microsoft.com/en-us/windows/win32/direct3d11/d3d10-graphics-programming-guide-output-merger-stage) | R01-03・R02 | Direct3Dのステージ、Depth/Stencil、Blend。概念の参考 | 未読 |
+| RES-13 | [Khronos Viewing and Transformations](https://wikis.khronos.org/opengl/Viewing_and_Transformations) / [Vertex Post-Processing](https://wikis.khronos.org/opengl/Perspective_Divide) | R01-04・R02-04 | 座標変換・透視除算・ビューポート。旧APIではなく概念を参照（2026-12-17確認） | 未読 |
+| RES-14 | [WebGPU Fundamentals: Perspective Projection](https://webgpufundamentals.org/webgpu/lessons/webgpu-perspective-projection.html) / [Cameras](https://webgpufundamentals.org/webgpu/lessons/webgpu-cameras) | R01-04・R02-04 | 投影とカメラの行列・図解・実装例（2026-12-17確認） | 未読 |
+| RES-15 | [W3C WebGPU: Coordinate Systems](https://www.w3.org/TR/webgpu/#coordinate-systems) | R01-04・R02 | クリップ座標・NDC・フレームバッファの規約（2026-12-17確認） | 未読 |
 
 新規教材には日付・用途・適用レッスン・参照状態を付ける。APIのバージョンや対応範囲は実装時に公式仕様で再確認する。
