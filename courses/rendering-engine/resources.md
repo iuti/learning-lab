@@ -7,8 +7,8 @@
 | RES-01 | [LearnOpenGL](https://learnopengl.com/) | R01–R04 | 三角形、座標系、シェーディング、PBR、Deferredなどの実装例。APIが異なっても概念を参照 | 未読 |
 | RES-02 | [Scratchapixel](https://www.scratchapixel.com/) | R01・R03 | レンダリング原理・射影・ラスタライズの理解 | 未読 |
 | RES-03 | [TinyRenderer](https://github.com/ssloy/tinyrenderer) | R01・R02 | ソフトウェアラスタライザーの内部を確認。必要な章だけ | 未読 |
-| RES-04 | [WebGPU Fundamentals](https://webgpufundamentals.org/webgpu/lessons/) | R02・R03・R06 | Buffer、Binding、描画、Computeの実装と実験 | 未読 |
-| RES-05 | [Khronos Vulkan Tutorial](https://docs.vulkan.org/tutorial/latest/) | R02・R05・R06 | Vulkanを選択する場合のセットアップ・同期・描画 | 未読 |
+| RES-04 | [WebGPU Fundamentals](https://webgpufundamentals.org/webgpu/lessons/) | R01-02・R02・R03・R06 | Command Encoder、Queue Submit、Buffer、Binding、描画、Computeの実装と実験 | 未読 |
+| RES-05 | [Khronos Vulkan Tutorial](https://docs.vulkan.org/tutorial/latest/) | R01-02・R02・R05・R06 | OverviewとFrames in flightで命令・提出・表示・並行実行を理解。Vulkan選択時はセットアップ・同期・描画 | 未読 |
 | RES-06 | [glTF 2.0 Registry](https://registry.khronos.org/glTF/) | R03・R07 | アセットロードの仕様確認 | 未読 |
 | RES-07 | [Catlike Coding: Custom SRP](https://catlikecoding.com/unity/tutorials/custom-srp/) | R04・R05 | Unityでのパス・Render Graph・Forward+の実装例 | 未読 |
 | RES-08 | [Unity SRP公式ドキュメント（日本語）](https://docs.unity.com/ja-jp/engine/6000.0/manual/rendering-and-post-processing/render-pipelines/scriptable-render-pipeline-introduction) | R01・R05 | 既知のUnityと独自エンジンの境界を対応付ける | 未読 |
