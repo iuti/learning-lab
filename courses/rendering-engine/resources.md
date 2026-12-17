@@ -14,7 +14,6 @@
 | RES-08 | [Unity SRP公式ドキュメント（日本語）](https://docs.unity.com/ja-jp/engine/6000.0/manual/rendering-and-post-processing/render-pipelines/scriptable-render-pipeline-introduction) | R01・R05 | 既知のUnityと独自エンジンの境界を対応付ける | 未読 |
 | RES-09 | [Real-Time Rendering Resources](https://www.realtimerendering.com/) | R03〜R07 | 技術比較や理論の追加調査。書籍は必要に応じて | 未読 |
 | RES-10 | [LearnOpenGL: Deferred Shading](https://learnopengl.com/Advanced-Lighting/Deferred-Shading) | R04-01 | ForwardとDeferredのパス・G-buffer・制約を比較 | 未読 |
-
 | RES-11 | [Khronos OpenGL Rendering Pipeline Overview](https://wikis.khronos.org/opengl/Rendering_Pipeline_Overview) | R01-03・R01-04 | 頂点処理、クリッピング、ラスタライズ、フラグメントの流れ | 未読 |
 | RES-12 | [Microsoft Learn Pipeline Stages](https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-pipeline-stages) / [Output-Merger Stage](https://learn.microsoft.com/en-us/windows/win32/direct3d11/d3d10-graphics-programming-guide-output-merger-stage) | R01-03・R02 | Direct3Dのステージ、Depth/Stencil、Blend。概念の参考 | 未読 |
 
